@@ -1,0 +1,36 @@
+.form-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #d1c4e9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #9575cd;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  background: #9575cd;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background: #7e57c2;
+  transform: scale(1.05);
+}
